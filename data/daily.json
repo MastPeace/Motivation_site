@@ -1,20 +1,19 @@
 {
-  "date": "2026-11-29",
-  "id": "q77246b2b",
-  "theme": "gratitude",
-  "en": "If you want to lift yourself up, lift up someone else.",
-  "ru": "Хочешь подняться сам — подними другого.",
-  "author": "Booker T. Washington",
-  "image": "https://images.unsplash.com/photo-1754163608249-202503d65bb2?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTF8fHN1bnNldCUyMGdyYXRpdHVkZSUyMGhhbmRzfGVufDB8MHx8fDE3OTU5MTc0MDN8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/booker_t_washington_101632",
-  "news_score": 7,
+  "date": "2026-11-30",
+  "id": "q68d6c835",
+  "theme": "innovation",
+  "en": "It is not the strongest of the species that survives, nor the most intelligent, but the one most responsive to change.",
+  "ru": "Выживает не самый сильный и не самый умный, а тот, кто лучше всех приспосабливается к переменам.",
+  "author": "Charles Darwin",
+  "image": "https://images.unsplash.com/photo-1650327034581-1711a15a5430?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Nnx8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTYwMDYxMTd8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/charles_darwin_391934",
+  "news_score": 5,
   "news_sample": [
-    "thanks",
-    "thank",
-    "giving"
+    "ai",
+    "space"
   ],
   "photo": {
-    "name": "Liana S",
-    "link": "https://unsplash.com/@cherstve_pechivo?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Adrien",
+    "link": "https://unsplash.com/@add_rien_20?utm_source=daily_motivation&utm_medium=referral"
   }
 }
