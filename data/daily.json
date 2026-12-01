@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-30",
-  "id": "q68d6c835",
-  "theme": "innovation",
-  "en": "It is not the strongest of the species that survives, nor the most intelligent, but the one most responsive to change.",
-  "ru": "Выживает не самый сильный и не самый умный, а тот, кто лучше всех приспосабливается к переменам.",
-  "author": "Charles Darwin",
-  "image": "https://images.unsplash.com/photo-1650327034581-1711a15a5430?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Nnx8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTYwMDYxMTd8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/charles_darwin_391934",
-  "news_score": 5,
+  "date": "2026-12-01",
+  "id": "qad9c9d58",
+  "theme": "learning",
+  "en": "Logic will get you from A to B. Imagination will take you everywhere.",
+  "ru": "Логика доставит тебя из точки А в точку Б. Воображение — куда угодно.",
+  "author": "Albert Einstein",
+  "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8M3x8cmVhZGluZyUyMGJvb2tzJTIwbGlicmFyeXxlbnwwfDB8fHwxNzk2MTE4NTQ0fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/albert_einstein_100002",
+  "news_score": 3,
   "news_sample": [
-    "ai",
-    "space"
+    "knowledge",
+    "study"
   ],
   "photo": {
-    "name": "Adrien",
-    "link": "https://unsplash.com/@add_rien_20?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Tom Hermans",
+    "link": "https://unsplash.com/@tomhermans?utm_source=daily_motivation&utm_medium=referral"
   }
 }
