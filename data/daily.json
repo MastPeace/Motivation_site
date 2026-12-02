@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-01",
-  "id": "qad9c9d58",
-  "theme": "learning",
-  "en": "Logic will get you from A to B. Imagination will take you everywhere.",
-  "ru": "Логика доставит тебя из точки А в точку Б. Воображение — куда угодно.",
-  "author": "Albert Einstein",
-  "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8M3x8cmVhZGluZyUyMGJvb2tzJTIwbGlicmFyeXxlbnwwfDB8fHwxNzk2MTE4NTQ0fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/albert_einstein_100002",
-  "news_score": 3,
+  "date": "2026-12-02",
+  "id": "q55e737d2",
+  "theme": "innovation",
+  "en": "Innovation is the unyielding drive to break the status quo and develop anew.",
+  "ru": "Инновация — непреклонное стремление сломать статус-кво и создать новое.",
+  "author": "Marc Benioff",
+  "image": "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8NXx8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTYyMjk3MDZ8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/marc_benioff_752364",
+  "news_score": 5,
   "news_sample": [
-    "knowledge",
-    "study"
+    "ai",
+    "research",
+    "space"
   ],
   "photo": {
-    "name": "Tom Hermans",
-    "link": "https://unsplash.com/@tomhermans?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Growtika",
+    "link": "https://unsplash.com/@growtika?utm_source=daily_motivation&utm_medium=referral"
   }
 }
