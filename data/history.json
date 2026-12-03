@@ -676,5 +676,15 @@
       "name": "Growtika",
       "link": "https://unsplash.com/@growtika?utm_source=daily_motivation&utm_medium=referral"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "id": "q7b4ad76f",
+    "theme": "perseverance",
+    "image": "https://images.unsplash.com/photo-1758172797460-4ad4fc792b5f?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTV8fHBlcnNldmVyYW5jZSUyMG1vdW50YWluJTIwY2xpbWJlcnxlbnwwfDB8fHwxNzk2MzMxNDc1fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+    "photo": {
+      "name": "Murat Ts.",
+      "link": "https://unsplash.com/@murtts?utm_source=daily_motivation&utm_medium=referral"
+    }
   }
 ]
