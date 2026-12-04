@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-03",
-  "id": "q7b4ad76f",
-  "theme": "perseverance",
-  "en": "Courage is not the absence of fear, but the triumph over it.",
-  "ru": "Смелость — не отсутствие страха, а победа над ним.",
-  "author": "Nelson Mandela",
-  "image": "https://images.unsplash.com/photo-1758172797460-4ad4fc792b5f?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTV8fHBlcnNldmVyYW5jZSUyMG1vdW50YWluJTIwY2xpbWJlcnxlbnwwfDB8fHwxNzk2MzMxNDc1fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/nelson_mandela_178102",
-  "news_score": 3,
+  "date": "2026-12-04",
+  "id": "q89a3025b",
+  "theme": "innovation",
+  "en": "We cannot solve our problems with the same thinking we used when we created them.",
+  "ru": "Невозможно решить проблему тем же мышлением, которое её породило.",
+  "author": "Albert Einstein",
+  "image": "https://images.unsplash.com/photo-1757466762489-52fea38071ad?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Nnx8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTYzODA1MDd8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/albert_einstein_121993",
+  "news_score": 4,
   "news_sample": [
-    "survive",
-    "effort",
-    "overcome"
+    "ai",
+    "research",
+    "quantum"
   ],
   "photo": {
-    "name": "Murat Ts.",
-    "link": "https://unsplash.com/@murtts?utm_source=daily_motivation&utm_medium=referral"
+    "name": "jonakoh _",
+    "link": "https://unsplash.com/@jonakoh?utm_source=daily_motivation&utm_medium=referral"
   }
 }
