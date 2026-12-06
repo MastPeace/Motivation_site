@@ -706,5 +706,15 @@
       "name": "Logan Voss",
       "link": "https://unsplash.com/@loganvoss?utm_source=daily_motivation&utm_medium=referral"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "id": "q672dd1e8",
+    "theme": "courage",
+    "image": "https://images.unsplash.com/photo-1609251237901-7bf2febea66a?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Mnx8Y291cmFnZSUyMGxpb24lMjBkdXNrfGVufDB8MHx8fDE3OTY1MjMyMTF8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+    "photo": {
+      "name": "Vishva Patel",
+      "link": "https://unsplash.com/@beatzke?utm_source=daily_motivation&utm_medium=referral"
+    }
   }
 ]

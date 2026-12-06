@@ -1,20 +1,19 @@
 {
-  "date": "2026-12-05",
-  "id": "q043c1ae6",
-  "theme": "innovation",
-  "en": "Talent hits a target no one else can hit. Genius hits a target no one else can see.",
-  "ru": "Талант попадает в цель, в которую никто не может попасть. Гений — в цель, которую никто не видит.",
-  "author": "Arthur Schopenhauer",
-  "image": "https://images.unsplash.com/photo-1762279388957-c6ed514d3353?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTB8fHRlY2hub2xvZ3klMjBhYnN0cmFjdCUyMGZ1dHVyZXxlbnwwfDB8fHwxNzk2NDM5MDY2fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/arthur_schopenhauer_106531",
-  "news_score": 4,
+  "date": "2026-12-06",
+  "id": "q672dd1e8",
+  "theme": "courage",
+  "en": "Doubt kills more dreams than failure ever will.",
+  "ru": "Сомнение убивает больше мечтаний, чем неудача.",
+  "author": "Suzy Kassem",
+  "image": "https://images.unsplash.com/photo-1609251237901-7bf2febea66a?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Mnx8Y291cmFnZSUyMGxpb24lMjBkdXNrfGVufDB8MHx8fDE3OTY1MjMyMTF8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/suzy_kassem_573028",
+  "news_score": 3,
   "news_sample": [
-    "ai",
-    "space",
-    "quantum"
+    "risk",
+    "hero"
   ],
   "photo": {
-    "name": "Logan Voss",
-    "link": "https://unsplash.com/@loganvoss?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Vishva Patel",
+    "link": "https://unsplash.com/@beatzke?utm_source=daily_motivation&utm_medium=referral"
   }
 }
