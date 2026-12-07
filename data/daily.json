@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-06",
-  "id": "q672dd1e8",
-  "theme": "courage",
-  "en": "Doubt kills more dreams than failure ever will.",
-  "ru": "Сомнение убивает больше мечтаний, чем неудача.",
-  "author": "Suzy Kassem",
-  "image": "https://images.unsplash.com/photo-1609251237901-7bf2febea66a?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Mnx8Y291cmFnZSUyMGxpb24lMjBkdXNrfGVufDB8MHx8fDE3OTY1MjMyMTF8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/suzy_kassem_573028",
-  "news_score": 3,
+  "date": "2026-12-07",
+  "id": "qefe11814",
+  "theme": "action",
+  "en": "The only way to do great work is to love what you do.",
+  "ru": "Единственный способ делать великие дела — любить то, что делаешь.",
+  "author": "Steve Jobs",
+  "image": "https://images.unsplash.com/photo-1567720419895-2afc8fad5248?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTV8fGFjdGlvbiUyMGxlYXAlMjBzdGFpcnN8ZW58MHwwfHx8MTc5NjYxMDI3OXww&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/steve_jobs_416859",
+  "news_score": 4,
   "news_sample": [
-    "risk",
-    "hero"
+    "launch",
+    "build",
+    "create"
   ],
   "photo": {
-    "name": "Vishva Patel",
-    "link": "https://unsplash.com/@beatzke?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Hennie Stander",
+    "link": "https://unsplash.com/@henniestander?utm_source=daily_motivation&utm_medium=referral"
   }
 }

@@ -716,5 +716,15 @@
       "name": "Vishva Patel",
       "link": "https://unsplash.com/@beatzke?utm_source=daily_motivation&utm_medium=referral"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "id": "qefe11814",
+    "theme": "action",
+    "image": "https://images.unsplash.com/photo-1567720419895-2afc8fad5248?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTV8fGFjdGlvbiUyMGxlYXAlMjBzdGFpcnN8ZW58MHwwfHx8MTc5NjYxMDI3OXww&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+    "photo": {
+      "name": "Hennie Stander",
+      "link": "https://unsplash.com/@henniestander?utm_source=daily_motivation&utm_medium=referral"
+    }
   }
 ]
