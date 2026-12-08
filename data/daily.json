@@ -1,20 +1,19 @@
 {
-  "date": "2026-12-07",
-  "id": "qefe11814",
-  "theme": "action",
-  "en": "The only way to do great work is to love what you do.",
-  "ru": "Единственный способ делать великие дела — любить то, что делаешь.",
-  "author": "Steve Jobs",
-  "image": "https://images.unsplash.com/photo-1567720419895-2afc8fad5248?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTV8fGFjdGlvbiUyMGxlYXAlMjBzdGFpcnN8ZW58MHwwfHx8MTc5NjYxMDI3OXww&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/steve_jobs_416859",
-  "news_score": 4,
+  "date": "2026-12-08",
+  "id": "q5cc340e2",
+  "theme": "rest",
+  "en": "Worry is a misuse of the imagination.",
+  "ru": "Тревога — бездарная трата воображения.",
+  "author": "Dan Zadra",
+  "image": "https://images.unsplash.com/photo-1672573411211-a6a1248c7b07?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8OXx8Y2FsbSUyMGxha2UlMjBzdW5yaXNlfGVufDB8MHx8fDE3OTY3MTMzODh8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/dan_zadra_145869",
+  "news_score": 2,
   "news_sample": [
-    "launch",
-    "build",
-    "create"
+    "recover",
+    "heal"
   ],
   "photo": {
-    "name": "Hennie Stander",
-    "link": "https://unsplash.com/@henniestander?utm_source=daily_motivation&utm_medium=referral"
+    "name": "d kah",
+    "link": "https://unsplash.com/@d_kah?utm_source=daily_motivation&utm_medium=referral"
   }
 }
