@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-10",
-  "id": "q0d757605",
-  "theme": "gratitude",
-  "en": "When you arise in the morning, think of what a precious privilege it is to be alive.",
-  "ru": "Проснувшись утром, подумай о том, какая это драгоценная привилегия — быть живым.",
-  "author": "Marcus Aurelius",
-  "image": "https://images.unsplash.com/photo-1755283269739-ed260c9c3e45?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8OHx8c3Vuc2V0JTIwZ3JhdGl0dWRlJTIwaGFuZHN8ZW58MHwwfHx8MTc5Njg5NDUzOHww&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://en.wikiquote.org/wiki/Marcus_Aurelius",
+  "date": "2026-12-11",
+  "id": "q33ed5dcb",
+  "theme": "hope",
+  "en": "The future belongs to those who believe in the beauty of their dreams.",
+  "ru": "Будущее принадлежит тем, кто верит в красоту своей мечты.",
+  "author": "Eleanor Roosevelt",
+  "image": "https://images.unsplash.com/photo-1503803548695-c2a7b4a5b875?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Mnx8aG9wZSUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDB8MHx8fDE3OTY5ODYyMzB8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/eleanor_roosevelt_101472",
   "news_score": 2,
   "news_sample": [
-    "thanks",
-    "thank"
+    "hope",
+    "future"
   ],
   "photo": {
-    "name": "Liana S",
-    "link": "https://unsplash.com/@cherstve_pechivo?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Sebastien Gabriel",
+    "link": "https://unsplash.com/@sgabriel?utm_source=daily_motivation&utm_medium=referral"
   }
 }
