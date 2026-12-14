@@ -786,5 +786,15 @@
       "name": "John Zhou",
       "link": "https://unsplash.com/@johnnzhou?utm_source=daily_motivation&utm_medium=referral"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "id": "q34d90a25",
+    "theme": "perseverance",
+    "image": "https://images.unsplash.com/photo-1779076457788-6f2012f2482d?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Nnx8cGVyc2V2ZXJhbmNlJTIwbW91bnRhaW4lMjBjbGltYmVyfGVufDB8MHx8fDE3OTcyNDA0MjF8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+    "photo": {
+      "name": "Veronica Dudarev",
+      "link": "https://unsplash.com/@veronicadu?utm_source=daily_motivation&utm_medium=referral"
+    }
   }
 ]
