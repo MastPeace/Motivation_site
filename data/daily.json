@@ -1,20 +1,19 @@
 {
-  "date": "2026-12-15",
-  "id": "q060957b8",
-  "theme": "innovation",
-  "en": "A person who never made a mistake never tried anything new.",
-  "ru": "Тот, кто никогда не ошибался, никогда не пробовал ничего нового.",
-  "author": "Albert Einstein",
-  "image": "https://images.unsplash.com/photo-1702295669371-fc110f29f62e?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8OHx8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTczNDgwNDl8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/albert_einstein_100001",
-  "news_score": 6,
+  "date": "2026-12-16",
+  "id": "q1989e105",
+  "theme": "learning",
+  "en": "The only true wisdom is in knowing you know nothing.",
+  "ru": "Я знаю только то, что ничего не знаю.",
+  "author": "Socrates",
+  "image": "https://images.unsplash.com/photo-1630343710506-89f8b9f21d31?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8NHx8cmVhZGluZyUyMGJvb2tzJTIwbGlicmFyeXxlbnwwfDB8fHwxNzk3NDEzMzAxfDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://en.wikiquote.org/wiki/Socrates",
+  "news_score": 2,
   "news_sample": [
-    "ai",
-    "research",
-    "space"
+    "teach",
+    "discover"
   ],
   "photo": {
-    "name": "MARIOLA GROBELSKA",
-    "link": "https://unsplash.com/@mariolagr?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Clay Banks",
+    "link": "https://unsplash.com/@claybanks?utm_source=daily_motivation&utm_medium=referral"
   }
 }
