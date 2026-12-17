@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-16",
-  "id": "q1989e105",
-  "theme": "learning",
-  "en": "The only true wisdom is in knowing you know nothing.",
-  "ru": "Я знаю только то, что ничего не знаю.",
-  "author": "Socrates",
-  "image": "https://images.unsplash.com/photo-1630343710506-89f8b9f21d31?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8NHx8cmVhZGluZyUyMGJvb2tzJTIwbGlicmFyeXxlbnwwfDB8fHwxNzk3NDEzMzAxfDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://en.wikiquote.org/wiki/Socrates",
-  "news_score": 2,
+  "date": "2026-12-17",
+  "id": "qf43d2f6c",
+  "theme": "innovation",
+  "en": "In the middle of difficulty lies opportunity.",
+  "ru": "В сердцевине любой трудности таится возможность.",
+  "author": "Albert Einstein",
+  "image": "https://images.unsplash.com/photo-1650327034581-1711a15a5430?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8N3x8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTc0NzE4Nzd8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/albert_einstein_100201",
+  "news_score": 5,
   "news_sample": [
-    "teach",
-    "discover"
+    "ai",
+    "research"
   ],
   "photo": {
-    "name": "Clay Banks",
-    "link": "https://unsplash.com/@claybanks?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Adrien",
+    "link": "https://unsplash.com/@add_rien_20?utm_source=daily_motivation&utm_medium=referral"
   }
 }

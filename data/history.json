@@ -816,5 +816,15 @@
       "name": "Clay Banks",
       "link": "https://unsplash.com/@claybanks?utm_source=daily_motivation&utm_medium=referral"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "id": "qf43d2f6c",
+    "theme": "innovation",
+    "image": "https://images.unsplash.com/photo-1650327034581-1711a15a5430?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8N3x8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTc0NzE4Nzd8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+    "photo": {
+      "name": "Adrien",
+      "link": "https://unsplash.com/@add_rien_20?utm_source=daily_motivation&utm_medium=referral"
+    }
   }
 ]
