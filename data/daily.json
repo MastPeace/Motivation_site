@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-22",
-  "id": "q226f7f9c",
-  "theme": "action",
-  "en": "Do not wait; the time will never be 'just right.' Start where you stand.",
-  "ru": "Не жди: «подходящее» время не наступит никогда. Начинай с того, что есть, и с того места, где стоишь.",
-  "author": "Napoleon Hill",
-  "image": "https://images.unsplash.com/photo-1550424616-ccbd4dc882e8?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8Mnx8YWN0aW9uJTIwbGVhcCUyMHN0YWlyc3xlbnwwfDB8fHwxNzk3OTA3MDMyfDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://www.brainyquote.com/quotes/napoleon_hill_132089",
-  "news_score": 4,
+  "date": "2026-12-23",
+  "id": "q5a8e4ac1",
+  "theme": "rest",
+  "en": "There is nothing permanent except change.",
+  "ru": "Нет ничего постояннее перемен.",
+  "author": "Heraclitus",
+  "image": "https://images.unsplash.com/photo-1545500425-a514ded6a000?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBsYWtlJTIwc3VucmlzZXxlbnwwfDB8fHwxNzk3OTg4MzY5fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://en.wikiquote.org/wiki/Heraclitus",
+  "news_score": 3,
   "news_sample": [
-    "launch",
-    "breakthrough"
+    "rest",
+    "recover",
+    "heal"
   ],
   "photo": {
-    "name": "Austin Distel",
-    "link": "https://unsplash.com/@austindistel?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Yuriy Bogdanov",
+    "link": "https://unsplash.com/@profepix?utm_source=daily_motivation&utm_medium=referral"
   }
 }
