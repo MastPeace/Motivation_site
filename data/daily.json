@@ -1,20 +1,19 @@
 {
-  "date": "2026-12-23",
-  "id": "q5a8e4ac1",
-  "theme": "rest",
-  "en": "There is nothing permanent except change.",
-  "ru": "Нет ничего постояннее перемен.",
-  "author": "Heraclitus",
-  "image": "https://images.unsplash.com/photo-1545500425-a514ded6a000?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBsYWtlJTIwc3VucmlzZXxlbnwwfDB8fHwxNzk3OTg4MzY5fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://en.wikiquote.org/wiki/Heraclitus",
-  "news_score": 3,
+  "date": "2026-12-24",
+  "id": "q9639789c",
+  "theme": "innovation",
+  "en": "Innovation is seeing what everybody has seen and thinking what nobody has thought.",
+  "ru": "Инновация — видеть то, что видят все, и думать то, что не думал никто.",
+  "author": "Albert Szent-Györgyi",
+  "image": "https://images.unsplash.com/photo-1781444549941-c71a30d42763?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTR8fHRlY2hub2xvZ3klMjBhYnN0cmFjdCUyMGZ1dHVyZXxlbnwwfDB8fHwxNzk4MDc1MTA0fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://www.brainyquote.com/quotes/albert_szent_gyorgyi_118081",
+  "news_score": 5,
   "news_sample": [
-    "rest",
-    "recover",
-    "heal"
+    "ai",
+    "space"
   ],
   "photo": {
-    "name": "Yuriy Bogdanov",
-    "link": "https://unsplash.com/@profepix?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Brecht Corbeel",
+    "link": "https://unsplash.com/@brechtcorbeel?utm_source=daily_motivation&utm_medium=referral"
   }
 }
