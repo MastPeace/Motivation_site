@@ -6,7 +6,7 @@ Runs in GitHub Actions (cron) with NO LLM. Pipeline:
   1. Fetch world news (Google News RSS, keyless).
   2. Score headlines against a fixed theme whitelist (keyword matching).
   3. Pick today's theme (dominant); fall back to a rotating base theme if news is weak.
-  4. Select a quote tagged with that theme, excluding all quotes used in the last COOLDOWN_DAYS.
+  4. Select a quote tagged with that theme, never repeating until the whole pool is used.
   5. Fetch a correlated image (Unsplash if UNSPLASH_ACCESS_KEY set, else seeded Picsum).
   6. Write data/daily.json + append to data/history.json (deterministic per date).
 
@@ -25,7 +25,6 @@ HISTORY_PATH = os.path.join(DATA, "history.json")
 
 # Keywords in themes.json are English, so only the English feed is scored.
 NEWS_FEEDS = ["https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"]
-COOLDOWN_DAYS = 30
 THEME_REPEAT_DAYS = 3      # themes used in the last N days get a score penalty (variety)
 THEME_REPEAT_FACTOR = 0.5
 MIN_WORD_STEM = 4          # keywords shorter than this must match a whole word ("ai" != "said")
@@ -118,14 +117,27 @@ def pick_theme(headlines, themes, fallback_pool, rng, recent_themes=()):
     return name, count, hits
 
 
+def unused_quotes(quotes, history):
+    used = {h.get("id") for h in history}
+    return [q for q in quotes if q["id"] not in used]
+
+
 def select_quote(quotes, history, theme, rng):
+    """Never repeat a quote until the whole pool has been used (full history, not a window).
+    Order: unused with the theme -> unused of any theme -> (pool exhausted) the
+    least-recently-used quote of the theme -> least-recently-used overall."""
     candidates = [q for q in quotes if theme in q.get("tags", [])]
-    used_ids = {h.get("id") for h in history}
-    fresh = [q for q in candidates if q["id"] not in used_ids]
-    if not fresh:
-        fresh = [q for q in quotes if q["id"] not in used_ids]  # ignore theme, still respect cooldown
-    pool = fresh or candidates or quotes
-    return rng.choice(pool)
+    fresh = unused_quotes(candidates, history) or unused_quotes(quotes, history)
+    if fresh:
+        return rng.choice(fresh)
+    last = {}
+    for i, h in enumerate(history):  # later index = more recent
+        last[h.get("id")] = i
+    for pool in (candidates, quotes):
+        if pool:
+            oldest = min(last.get(q["id"], -1) for q in pool)
+            return rng.choice([q for q in pool if last.get(q["id"], -1) == oldest])
+    raise ValueError("quote pool is empty")
 
 
 UTM = "utm_source=daily_motivation&utm_medium=referral"
@@ -182,7 +194,6 @@ def moscow_today():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=None)
-    ap.add_argument("--cooldown", type=int, default=COOLDOWN_DAYS)
     args = ap.parse_args()
 
     date = args.date or moscow_today()
@@ -199,10 +210,14 @@ def main():
     rng = date_seed(date)
     headlines = fetch_feeds()
     recent = {h.get("theme") for h in history[-THEME_REPEAT_DAYS:]}
-    theme, score, sample = pick_theme(headlines, themes, fallback_pool, rng, recent)
+    # Only score themes that still have unused quotes, so a drained theme can't keep winning.
+    fresh_tags = {t for q in unused_quotes(quotes, history) for t in q.get("tags", [])}
+    live = [t for t in themes if t["name"] in fresh_tags] or themes
+    live_fallback = [n for n in fallback_pool if n in fresh_tags] or fallback_pool
+    theme, score, sample = pick_theme(headlines, live, live_fallback, rng, recent)
     theme_obj = next((t for t in themes if t["name"] == theme), themes[0] if themes else {})
 
-    quote = select_quote(quotes, history[-args.cooldown:], theme, rng)
+    quote = select_quote(quotes, history, theme, rng)
     key = os.environ.get("UNSPLASH_ACCESS_KEY")
     img, photo = image_url(theme_obj, rng, key, date)
 
@@ -229,7 +244,7 @@ def main():
     history.append(h_entry)
     save_json(HISTORY_PATH, history[-365:])  # keep a rolling year
 
-    log(f"date={date} theme={theme} score={score} quote_id={quote['id']} ({quote['en'][:40]}...) cooldown_window={args.cooldown}d")
+    log(f"date={date} theme={theme} score={score} quote_id={quote['id']} ({quote['en'][:40]}...) unused_left={len(unused_quotes(quotes, history)) - 1}")
 
 
 if __name__ == "__main__":

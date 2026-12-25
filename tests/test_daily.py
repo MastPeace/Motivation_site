@@ -39,6 +39,25 @@ class SelectQuote(unittest.TestCase):
             got = daily.select_quote(qs, [{"id": "a"}], "x", random.Random(seed))
             self.assertEqual(got["id"], "b")
 
+    def test_no_repeat_until_pool_exhausted(self):
+        qs = [{"id": i, "tags": ["x"]} for i in "abcd"]
+        hist = []
+        for seed in range(4):
+            got = daily.select_quote(qs, hist, "x", random.Random(seed))
+            self.assertNotIn(got["id"], [h["id"] for h in hist])
+            hist.append({"id": got["id"]})
+
+    def test_other_theme_used_before_repeating(self):
+        qs = [{"id": "a", "tags": ["x"]}, {"id": "b", "tags": ["y"]}]
+        got = daily.select_quote(qs, [{"id": "a"}], "x", random.Random(1))
+        self.assertEqual(got["id"], "b")
+
+    def test_exhausted_pool_takes_least_recently_used(self):
+        qs = [{"id": "a", "tags": ["x"]}, {"id": "b", "tags": ["x"]}]
+        for seed in range(10):
+            got = daily.select_quote(qs, [{"id": "a"}, {"id": "b"}], "x", random.Random(seed))
+            self.assertEqual(got["id"], "a")
+
 
 if __name__ == "__main__":
     unittest.main()
