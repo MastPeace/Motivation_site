@@ -1,20 +1,19 @@
 {
-  "date": "2026-12-27",
-  "id": "qeb6e8b89",
+  "date": "2026-12-28",
+  "id": "qed949b67",
   "theme": "innovation",
-  "en": "Imagination is more important than knowledge.",
-  "ru": "Воображение важнее знаний.",
+  "en": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
+  "ru": "Главное — не переставать задавать вопросы. У любопытства есть собственный смысл.",
   "author": "Albert Einstein",
-  "image": "https://images.unsplash.com/photo-1762279388957-c6ed514d3353?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTB8fHRlY2hub2xvZ3klMjBhYnN0cmFjdCUyMGZ1dHVyZXxlbnwwfDB8fHwxNzk4MzMxNDc0fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "image": "https://images.unsplash.com/photo-1689443111384-1cf214df988a?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8OXx8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTg0MTkxMTJ8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
   "source": "https://en.wikiquote.org/wiki/Albert_Einstein",
-  "news_score": 5,
+  "news_score": 3,
   "news_sample": [
     "ai",
-    "disrupt",
     "space"
   ],
   "photo": {
-    "name": "Logan Voss",
-    "link": "https://unsplash.com/@loganvoss?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Martin Martz",
+    "link": "https://unsplash.com/@martz90?utm_source=daily_motivation&utm_medium=referral"
   }
 }
