@@ -936,5 +936,15 @@
       "name": "Martin Martz",
       "link": "https://unsplash.com/@martz90?utm_source=daily_motivation&utm_medium=referral"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "id": "qeb8b6713",
+    "theme": "action",
+    "image": "https://images.unsplash.com/photo-1571087917386-2fb7b100eba1?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8M3x8YWN0aW9uJTIwbGVhcCUyMHN0YWlyc3xlbnwwfDB8fHwxNzk4NTE1MjMyfDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+    "photo": {
+      "name": "Daniel Schaffer",
+      "link": "https://unsplash.com/@le_me?utm_source=daily_motivation&utm_medium=referral"
+    }
   }
 ]

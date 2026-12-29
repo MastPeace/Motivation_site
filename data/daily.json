@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-28",
-  "id": "qed949b67",
-  "theme": "innovation",
-  "en": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
-  "ru": "Главное — не переставать задавать вопросы. У любопытства есть собственный смысл.",
-  "author": "Albert Einstein",
-  "image": "https://images.unsplash.com/photo-1689443111384-1cf214df988a?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8OXx8dGVjaG5vbG9neSUyMGFic3RyYWN0JTIwZnV0dXJlfGVufDB8MHx8fDE3OTg0MTkxMTJ8MA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://en.wikiquote.org/wiki/Albert_Einstein",
-  "news_score": 3,
+  "date": "2026-12-29",
+  "id": "qeb8b6713",
+  "theme": "action",
+  "en": "Do what you can, with what you have, where you are.",
+  "ru": "Делай, что можешь, с тем, что имеешь, там, где находишься.",
+  "author": "Theodore Roosevelt",
+  "image": "https://images.unsplash.com/photo-1571087917386-2fb7b100eba1?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8M3x8YWN0aW9uJTIwbGVhcCUyMHN0YWlyc3xlbnwwfDB8fHwxNzk4NTE1MjMyfDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://en.wikiquote.org/wiki/Theodore_Roosevelt",
+  "news_score": 2,
   "news_sample": [
-    "ai",
-    "space"
+    "launch",
+    "create"
   ],
   "photo": {
-    "name": "Martin Martz",
-    "link": "https://unsplash.com/@martz90?utm_source=daily_motivation&utm_medium=referral"
+    "name": "Daniel Schaffer",
+    "link": "https://unsplash.com/@le_me?utm_source=daily_motivation&utm_medium=referral"
   }
 }
