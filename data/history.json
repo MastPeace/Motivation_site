@@ -956,5 +956,15 @@
       "name": "Martin Martz",
       "link": "https://unsplash.com/@martz90?utm_source=daily_motivation&utm_medium=referral"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "id": "qff13f5f0",
+    "theme": "innovation",
+    "image": "https://images.unsplash.com/photo-1762279389042-9439bfb6c155?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTJ8fHRlY2hub2xvZ3klMjBhYnN0cmFjdCUyMGZ1dHVyZXxlbnwwfDB8fHwxNzk4NjgwOTQ4fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+    "photo": {
+      "name": "Logan Voss",
+      "link": "https://unsplash.com/@loganvoss?utm_source=daily_motivation&utm_medium=referral"
+    }
   }
 ]
