@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-31",
-  "id": "qff13f5f0",
-  "theme": "innovation",
-  "en": "Every great advance in science has issued from a new audacity of imagination.",
-  "ru": "Каждый великий шаг в науке начинался с новой смелости воображения.",
-  "author": "John Dewey",
-  "image": "https://images.unsplash.com/photo-1762279389042-9439bfb6c155?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8MTJ8fHRlY2hub2xvZ3klMjBhYnN0cmFjdCUyMGZ1dHVyZXxlbnwwfDB8fHwxNzk4NjgwOTQ4fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
-  "source": "https://en.wikiquote.org/wiki/John_Dewey",
-  "news_score": 5,
+  "date": "2027-01-01",
+  "id": "q77671408",
+  "theme": "action",
+  "en": "The way to get started is to quit talking and begin doing.",
+  "ru": "Чтобы начать, нужно перестать говорить и начать делать.",
+  "author": "Walt Disney",
+  "image": "https://images.unsplash.com/flagged/photo-1576661383635-5f09aa163368?ixid=M3wxMTAwNDI5fDB8MXxzZWFyY2h8OHx8YWN0aW9uJTIwbGVhcCUyMHN0YWlyc3xlbnwwfDB8fHwxNzk4NzY4MjM0fDA&ixlib=rb-4.1.0&w=1200&h=800&fit=crop&q=80",
+  "source": "https://en.wikiquote.org/wiki/Walt_Disney",
+  "news_score": 3,
   "news_sample": [
-    "ai",
-    "space"
+    "launch",
+    "build"
   ],
   "photo": {
-    "name": "Logan Voss",
-    "link": "https://unsplash.com/@loganvoss?utm_source=daily_motivation&utm_medium=referral"
+    "name": "SAJJAD salehi",
+    "link": "https://unsplash.com/@imsajjad?utm_source=daily_motivation&utm_medium=referral"
   }
 }
